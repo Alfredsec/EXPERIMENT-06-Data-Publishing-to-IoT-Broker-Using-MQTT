@@ -1,8 +1,8 @@
 # EXPERIMENT-06-Data-Publishing-to-IoT-Broker-Using-MQTT3
- ## NAME:SANJAY M
- ## REGISTER NUMBER: 212222110038
+ ## NAME: Alfred A B
+ ## REGISTER NUMBER: 212222110002
  ## DEPARTMENT:iot
- ## YEAR: 4th year
+
  ## Aim:
 To publish data to an IoT broker using the MQTT protocol.
 
